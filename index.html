@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#030303">
+  <title>Escáner de Frecuencia Financiera™ 2026</title>
+  <meta name="description" content="Descubre la frecuencia que controla tu relación con el dinero. Un diagnóstico profundo en 7 preguntas.">
+  <meta property="og:title" content="Escáner de Frecuencia Financiera™ 2026">
+  <meta property="og:description" content="Tu problema no es el dinero. Es la frecuencia desde la que has aprendido a vivir.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Global particle canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Noise grain overlay -->
+  <div id="grain"></div>
+
+  <!-- App root -->
+  <div id="app">
+
+    <!-- ════════════════════════════════
+         SCREEN 1: INTRO CINEMATOGRÁFICA
+         ════════════════════════════════ -->
+    <section id="screen-intro" class="screen active">
+      <div class="intro-center">
+        <div class="intro-year" id="intro-year">2026</div>
+        <div class="intro-line intro-line-1" id="intro-line-1">Tu problema no es el dinero.</div>
+        <div class="intro-line intro-line-2" id="intro-line-2">Es la frecuencia desde la que<br>has aprendido a vivir.</div>
+        <div class="intro-sub" id="intro-sub">Y mientras no cambie… tu realidad seguirá repitiéndose.</div>
+        <button class="cta-start" id="btn-start">
+          <span class="cta-start-text">COMENZAR ESCANEO</span>
+          <span class="cta-start-icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="intro-credits">Diagnóstico emocional · Dr. Vane García · @hipnoabundancia</div>
+      </div>
+      <div class="intro-freq-visual" id="intro-freq"></div>
+    </section>
+
+    <!-- ════════════════════════════════
+         SCREEN 2: QUIZ
+         ════════════════════════════════ -->
+    <section id="screen-quiz" class="screen">
+
+      <!-- Progress -->
+      <div class="quiz-progress" id="quiz-progress">
+        <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+        <div class="quiz-progress-label">
+          <span id="q-num">01</span>
+          <span class="q-sep">/</span>
+          <span>07</span>
+        </div>
+      </div>
+
+      <!-- Question area -->
+      <div class="quiz-area" id="quiz-area">
+        <div class="question-wrap" id="question-wrap">
+          <div class="question-prefix" id="q-prefix">Pregunta</div>
+          <div class="question-text" id="q-text"></div>
+          <div class="answers-list" id="answers-list"></div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ════════════════════════════════
+         SCREEN 3: ESCÁNER ANIMADO
+         ════════════════════════════════ -->
+    <section id="screen-scanner" class="screen">
+      <div class="scanner-wrap">
+        <canvas id="scanner-canvas"></canvas>
+        <div class="scanner-overlay">
+          <div class="scanner-label" id="scanner-label">Analizando tu frecuencia…</div>
+          <div class="scanner-bar-wrap">
+            <div class="scanner-bar" id="scanner-bar"></div>
+          </div>
+          <div class="scanner-code" id="scanner-code">FREQ-SCAN-2026</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════
+         SCREEN 4: RESULTADO EMOCIONAL
+         ════════════════════════════════ -->
+    <section id="screen-result" class="screen">
+      <div class="result-wrap">
+
+        <!-- Tag del tipo -->
+        <div class="result-tag" id="result-tag"></div>
+
+        <!-- Título del resultado -->
+        <div class="result-title" id="result-title"></div>
+
+        <!-- Frecuencia badge -->
+        <div class="result-freq-badge">
+          <div class="rfb-inner">
+            <canvas id="mini-freq-canvas" width="200" height="60"></canvas>
+          </div>
+        </div>
+
+        <!-- Mensaje profundo -->
+        <div class="result-message" id="result-message"></div>
+
+        <!-- Divisor -->
+        <div class="result-divider"></div>
+
+        <!-- Momento emocional final -->
+        <div class="result-epilogue" id="result-epilogue">
+          <p class="ep-line" id="ep1">Pero una frecuencia puede reprogramarse.</p>
+          <p class="ep-line ep-pause" id="ep2">Y cuando cambia tu frecuencia…<br>comienza a cambiar tu realidad.</p>
+          <p class="ep-line ep-final" id="ep3">No necesitas seguir viviendo desde supervivencia.</p>
+        </div>
+
+        <!-- CTA FINAL -->
+        <div class="result-cta-wrap" id="result-cta-wrap">
+          <button class="cta-final" id="btn-final" onclick="window.location.href='https://academia.mundophi.com/frecuencia-dinero-premium'">
+            <span class="cta-final-glow"></span>
+            <span class="cta-final-text">ACTIVA TU INTERRUPTOR DEL DINERO</span>
+            <span class="cta-final-sub">Sistema La Frecuencia del Dinero Premium →</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- /app -->
+
+  <script src="script.js"></script>
+</body>
+</html>
